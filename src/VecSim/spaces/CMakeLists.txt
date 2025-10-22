@@ -9,7 +9,7 @@ include(${root}/cmake/cpu_features.cmake)
 
 project(VectorSimilarity_Spaces)
 
-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Werror -Wall")
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall")
 
 set(OPTIMIZATIONS "")
 
