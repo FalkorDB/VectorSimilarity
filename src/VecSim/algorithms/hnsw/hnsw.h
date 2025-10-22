@@ -39,6 +39,7 @@
 
 using std::pair;
 
+typedef unsigned short ushort;
 typedef uint8_t elementFlags;
 
 template <typename DistType>
