@@ -30,7 +30,7 @@ python = "^3.10"
 
 [tool.poetry.dev-dependencies]
 numpy = "*"
-hnswlib = "^0.6.2"
+hnswlib = "^0.8.0"
 pytest = "^8.3"
 scipy = "^1.14.1"
 h5py = "^3.7.0"
