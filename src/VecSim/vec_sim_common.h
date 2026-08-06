@@ -20,7 +20,9 @@ extern "C" {
 #define DEFAULT_BLOCK_SIZE 1024
 #define INVALID_ID         UINT_MAX
 #define INVALID_LABEL      SIZE_MAX
+#ifndef UNUSED
 #define UNUSED(x)          (void)(x)
+#endif
 
 // Hybrid policy values
 #define VECSIM_POLICY_ADHOC_BF "adhoc_bf"
